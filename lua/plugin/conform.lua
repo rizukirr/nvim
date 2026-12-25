@@ -18,7 +18,6 @@ return {
             c = { "clang_format" },
             cpp = { "clang_format" },
             rust = { "rustfmt" },
-            kotlin = { "ktlint" },
         },
         format_on_save = {
             lsp_format = "fallback",

@@ -20,8 +20,6 @@ return {
                 "pyright",
                 "ruff",
                 "black",
-                -- kotlin
-                "ktlint",
             },
             automatic_installation = true,
             automatic_enable = false, -- Disable automatic enabling to use manual control

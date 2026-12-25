@@ -26,6 +26,10 @@ return {
                     find_files = {
                         hidden = true,
                     },
+                    -- Library files live in ~/.gradle, which file_ignore_patterns hides.
+                    lsp_definitions = { file_ignore_patterns = {} },
+                    lsp_type_definitions = { file_ignore_patterns = {} },
+                    lsp_implementations = { file_ignore_patterns = {} },
                     live_grep = {
                         additional_args = { "--hidden" },
                     },
